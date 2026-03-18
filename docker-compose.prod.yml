@@ -1,0 +1,7 @@
+name: ideas-marketplace
+
+services:
+  app:
+    restart: always
+    environment:
+      NODE_ENV: production
